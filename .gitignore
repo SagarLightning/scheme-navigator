@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables & secrets (NEVER COMMIT)
+.env
+.streamlit/secrets.toml
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Cache directories
+.cache/
+data/raw/.cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db
